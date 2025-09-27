@@ -1,0 +1,27 @@
+# Node modules
+node_modules/
+client/node_modules/
+backend-setups/node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+client/.env
+backend-setups/.env
+
+# Build outputs
+/dist
+/build
+client/build
+client/dist
+backend-setups/build
+backend-setups/dist
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
